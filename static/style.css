@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f3ea;color:#193f34;font:16px Tahoma,Arial,sans-serif}
+main{height:100dvh;display:grid;place-content:center;justify-items:center;transition:padding-right .25s}
+main svg{width:clamp(135px,21vw,290px)}
+h1{font: bold 76px Georgia,serif;margin:0}
+button,input{font:inherit;color:inherit;border:none;background:none}
+button{cursor:pointer;padding:8px}
+button:hover{filter:brightness(.88);text-decoration:underline}
+button:disabled{opacity:.5}
+#openChat,form button{border-radius:50%;background:#194e3f;color:white;display:grid;place-items:center}
+#openChat{position:fixed;bottom:24px;right:24px;width:62px;height:62px;box-shadow:0 6px 20px #193f3433}
+#openChat svg{width:32px}
+[hidden]{display:none!important}
+#chat{position:fixed;right:24px;bottom:24px;width:min(370px,calc(100vw - 40px));height:min(530px,72dvh);background:#fff;border:1px solid #deded4;box-shadow:0 14px 55px #193f3424;border-radius:22px;display:flex;flex-direction:column;overflow:hidden}
+header,form,#choices{display:flex;align-items:center;gap:6px;padding:12px 16px}
+header{background:#194e3f;color:white}
+strong{font: bold 29px Georgia,serif;margin-left:auto}
+#clear{font-size:13px}
+#closeChat{font-size:26px;line-height:1}
+#log{flex:1;overflow:auto;padding:16px}
+p{width:fit-content;max-width:90%;border-radius:17px 17px 4px;padding:10px 14px;margin:0 0 12px;background:#f2f2eb;line-height:1.7;overflow-wrap:anywhere;white-space:pre-line}
+.me{margin-right:auto;background:#d6ebdf;border-radius:17px 17px 17px 4px}
+#choices{flex-wrap:wrap;padding-block:6px}
+#choices button{border:1px solid #aac7b6;border-radius:20px;font-size:14px;padding:7px 11px}
+form{border-top:1px solid #eee}
+input{flex:1;min-width:0;padding:8px}
+form button{width:41px;height:41px;font-size:23px}
+@media(min-width:801px){body:has(#chat:not([hidden])) main{padding-right:32vw}}
+@media(max-width:800px){
+ #chat{right:5vw;bottom:3dvh;width:90vw;height:69dvh}
+ body:has(#chat:not([hidden])) main{height:28dvh;display:flex;align-items:center;direction:ltr;gap:15px}
+ main svg{max-height:20dvh}h1{font-size:48px}
+}

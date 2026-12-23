@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وَرَق</title>
+<link rel="stylesheet" href="/static/style.css">
+<main>
+  <svg viewBox="0 0 260 225" aria-hidden="true">
+    <g stroke="#203f35" stroke-width="3" stroke-linejoin="round">
+      <path fill="#214f41" d="M18 141 123 86 239 138 239 155 132 211 18 158Z"/>
+      <path fill="#f4ba56" d="M18 141 123 86 239 138 132 194Z"/>
+      <path fill="#e5855b" d="M18 111 123 56 239 108 132 164Z"/>
+      <path fill="#fffef6" d="M18 81 123 26 239 78 132 134Z"/>
+      <path fill="#92bfa1" d="M175 49 145 65 209 94 239 78Z"/>
+      <path fill="none" d="m75 78 48 22m-32-31 29 13M41 39l-9-14m29 8V14M24 54 8 48"/>
+    </g>
+  </svg>
+  <h1>وَرَق</h1>
+</main>
+<section id="chat" hidden aria-label="المحادثة">
+  <header><strong>وَرَق</strong><button id="clear" title="Clear Chat">مسح المحادثة</button>
+  <button id="closeChat" aria-label="إغلاق">×</button></header>
+  <div id="log" role="log"></div>
+  <div id="choices"></div>
+  <form><input placeholder="اكتبي سؤالك..." aria-label="السؤال" maxlength="300" required>
+  <button aria-label="إرسال">←</button></form>
+</section>
+<button id="openChat" aria-label="فتح المحادثة" aria-expanded="false" aria-controls="chat">
+<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 22C-3 6 21 -2 27 11Q33 27 13 26L5 29Z"/><path d="M10 13h11m-11 5h7"/></svg>
+</button>
+<script src="/static/chat.js"></script>
+</html>
